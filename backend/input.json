@@ -1,0 +1,15 @@
+{
+  "assistant_id": "medical_workflow",
+  "input": {
+    "messages": [
+      {"role": "user", "content": "J ai de la fievre"}
+    ],
+    "patient_responses": [
+      "Fievre et maux de tete",
+      "3 jours",
+      "39 degres",
+      "Aucun antecedent",
+      "Aucun medicament"
+    ]
+  }
+}

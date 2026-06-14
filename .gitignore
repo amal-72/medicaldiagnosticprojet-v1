@@ -1,0 +1,7 @@
+﻿.env
+backend/.env
+venv/
+backend/venv/
+.langgraph_api/
+__pycache__/
+*.pyc

@@ -1,0 +1,7 @@
+{
+  "graphs": {
+    "medical_workflow": "./app/graph.py:graph"
+  },
+  "python_version": "3.11",
+  "dependencies": ["."]
+}
